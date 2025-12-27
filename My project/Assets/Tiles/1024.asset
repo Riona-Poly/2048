@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: 1024
   m_EditorClassIdentifier: 
   number: 0
-  backgroundColor: {r: 0.78431374, g: 0.73333335, b: 0.9254902, a: 0.003921569}
-  textColor: {r: 0.04150939, g: 0.033755746, b: 0.033755746, a: 0}
+  backgroundColor: {r: 0.78431374, g: 0.73333335, b: 0.9254902, a: 1}
+  textColor: {r: 0.04150939, g: 0.033755746, b: 0.033755746, a: 1}
